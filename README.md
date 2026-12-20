@@ -1,37 +1,25 @@
 <p><img src="assets/banner.svg" alt="Sam (Yigit) — Desktop software, applied AI, and independent games" width="100%" /></p>
 
-# Sam (Yigit)
+I build desktop tools and browser games in **Python**, **JavaScript**, and **C++**. I publish games as [BravenDev on itch.io](https://samykar.itch.io).
 
-I make desktop apps, local AI tools, and games using **Python, JavaScript, and C++**. Most of my apps run locally and keep your data on your computer.
+**[Project portfolio](https://github.com/SamYKarabacak/Portfolio)** · [Projects in development](https://github.com/SamYKarabacak/Portfolio#projects-in-development)
 
-[Project portfolio](https://github.com/SamYKarabacak/Portfolio) · [Games on itch.io](https://samykar.itch.io) · [Starkey Bridge Consulting](https://starkeybridgeconsulting.com)
+## Software
 
-## Desktop applications
+**[SourceDesk](https://github.com/SamYKarabacak/SourceDesk)** · [Latest release](https://github.com/SamYKarabacak/SourceDesk/releases/latest)<br>
+Search PDFs and text files locally, open the passage behind a result, and export notes with citations. Built with FastAPI and SQLite, with optional Ollama support.
 
-| Project | What it does |
-| --- | --- |
-| [SBC Parallel](https://github.com/SamYKarabacak/Portfolio/blob/main/projects/sbc-parallel.md) | Compare business workflows and see how changes affect queues, staffing, and turnaround. |
-| [SBC QuickQuote](https://github.com/SamYKarabacak/Portfolio/blob/main/projects/sbc-quickquote.md) | Create itemized quotations, save PDFs, and keep a local quotation library. |
-| [Quaymetric](https://github.com/SamYKarabacak/Portfolio/blob/main/projects/quaymetric.md) | Work with transactions, invoices, budgets, cash plans, and pricing. |
-| [LedgerDesk](https://github.com/SamYKarabacak/LedgerDesk) | Track income and expenses in separate currency views, with CSV exports and backups. |
+**[LedgerDesk](https://github.com/SamYKarabacak/LedgerDesk)** · [Windows download](https://github.com/SamYKarabacak/LedgerDesk/releases/latest)<br>
+Track income and expenses across six currencies. Each currency has its own totals, and the app runs offline from a portable folder.
 
-I keep the source for Parallel, QuickQuote, and Quaymetric private. You can read more about them in my portfolio.
+## Browser games
 
-## Local document research
+| Game | How it plays | Source |
+| --- | --- | --- |
+| [**SLINGSHIFT**](https://samykar.itch.io/slingshift) | Use gravity and one correction burn to navigate 12 orbital puzzles. | [C++20 / raylib](https://github.com/SamYKarabacak/SLINGSHIFT) |
+| [**THE LAST MESSAGE**](https://samykar.itch.io/the-last-message) | Reply to a stranger at 2:17 a.m. and find one of four endings. | [JavaScript](https://github.com/SamYKarabacak/THE-LAST-MESSAGE) |
+| [**PULZIX**](https://samykar.itch.io/pulzix) | Tap as the spark crosses the target and build a streak to change the music. | Private |
 
-**[SourceDesk](https://github.com/SamYKarabacak/SourceDesk)** searches PDFs, Markdown, and text files on your computer. Open the passage behind a result, save research notes, or use an optional Ollama model for answers with citations.
+## Research
 
-Built with Python, FastAPI, SQLite, and JavaScript.
-
-## Games
-
-- **[SLINGSHIFT](https://github.com/SamYKarabacak/SLINGSHIFT)** — A twelve-level orbital puzzle game built with C++20, raylib, and WebAssembly.
-- **[THE LAST MESSAGE](https://github.com/SamYKarabacak/THE-LAST-MESSAGE)** — A late-night conversation that branches into four endings.
-- **[PULZIX](https://samykar.itch.io/pulzix)** — A timing game with Classic and Daily Challenge modes, reactive sound, and a free demo.
-- **[DON’T OPEN THE DOOR](https://github.com/SamYKarabacak/Portfolio/blob/main/projects/dont-open-the-door.md)** — Psychological horror built around an apartment, environmental interactions, and choices that carry through the story. In development at 0.1.28.
-
-I use **SamYKar** for my game projects.
-
-## Research in progress
-
-I'm studying **[how language models select records and copy identifiers exactly](https://github.com/SamYKarabacak/Portfolio/blob/main/projects/identifier-extraction-research.md)**. The work uses synthetic data and reproducible scoring. The manuscript is still in preparation.
+I study [how language models handle identifiers](https://github.com/SamYKarabacak/Portfolio/blob/main/projects/identifier-extraction-research.md). I check whether each model chose the right record and preserved every character, including leading zeros.
